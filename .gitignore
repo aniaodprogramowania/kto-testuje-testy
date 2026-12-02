@@ -1,0 +1,12 @@
+# Local environment.
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.hypothesis/
+.mutmut-cache
+mutants/
+
+# Online game team token.
+.druzyna.json

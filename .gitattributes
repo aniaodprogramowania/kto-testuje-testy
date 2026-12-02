@@ -1,0 +1,2 @@
+# Keep LF everywhere so the judge's checksum matches on every OS.
+* text=auto eol=lf
